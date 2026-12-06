@@ -68,6 +68,7 @@ Updating, uninstalling and troubleshooting are in **[INSTALL.md](INSTALL.md)**.
 **Live activities**
 - **Now Playing** from any app: album art and animated bars beside the camera, plus a player with a scrubber and transport controls.
   - **Up next for Spotify:** the next songs in your queue, after a one-time sign-in with your own free Spotify app.
+  - **Lyrics in the player** (opt-in): three timed lines under the song. The line being sung fills in word by word, and the lines glide up as the song moves on. Turn it on in Settings › Now Playing › **Lyrics in the player**.
   - The accent colour comes from the album art.
   - The panel peeks when the track changes.
 - **Volume, brightness and keyboard backlight.** Zenith takes the media keys, so macOS's own pop-up never shows, only Zenith's.
@@ -119,6 +120,8 @@ Measured on a 14" MacBook Pro (M1 Pro, 120 Hz) with every feature on.
 ## Permissions
 
 Zenith asks only when you turn a feature on, and never asks for Screen Recording.
+
+With lyrics on, Zenith asks [lrclib.net](https://lrclib.net) for each song's lyrics once, when the song changes, and sends only its title, artist, album and length.
 
 | Feature | Permission |
 |---|---|
